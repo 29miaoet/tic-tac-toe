@@ -83,8 +83,8 @@ public:
   /*
    * Uses minimax analysis and depth weighted evaluation, alpha-beta pruning not necessary.
    */
-  std::pair<int, std::array<int, 2>> getBestMove(bool initialPlayer, int depth = 0,
-                                                 int maxDepth = 10) {
+  std::pair<int, std::array<int, 2>>
+  getBestMove(bool initialPlayer, int depth = 0, int maxDepth = 10) {
     int endingCode = winner();
     if (endingCode != 0) {
       // Game already ended, no best move
